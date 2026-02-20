@@ -1,0 +1,54 @@
+2026-01-09 20:53:05,140 - INFO - Analizing file: eap\FixedFoundation.shp
+2026-01-09 20:53:39,889 - INFO - Shapes to analyze: 3476
+2026-01-09 20:54:42,051 - INFO - Shapes analyzed: 1000
+2026-01-09 20:56:48,351 - INFO - Shapes analyzed: 2000
+2026-01-09 20:58:24,681 - INFO - Shapes analyzed: 3000
+2026-01-09 20:58:38,854 - INFO - Shapes analyzed: 3476
+2026-01-09 20:58:38,879 - INFO - Analizing file: eap\FloatingFoundation.shp
+2026-01-09 20:58:52,039 - INFO - Shapes to analyze: 1804
+2026-01-09 21:03:05,575 - INFO - Shapes analyzed: 1000
+2026-01-09 21:03:42,661 - INFO - Shapes analyzed: 1804
+2026-01-09 21:03:42,711 - INFO - Analizing file: eca\FixedFoundation.shp
+2026-01-09 21:13:58,937 - INFO - Shapes to analyze: 5134
+2026-01-09 21:14:58,665 - INFO - Shapes analyzed: 1000
+2026-01-09 21:16:25,933 - INFO - Shapes analyzed: 2000
+2026-01-09 21:19:26,605 - INFO - Shapes analyzed: 3000
+2026-01-09 21:20:55,433 - INFO - Shapes analyzed: 4000
+2026-01-09 21:21:34,085 - INFO - Shapes analyzed: 5000
+2026-01-09 21:21:36,277 - INFO - Shapes analyzed: 5134
+2026-01-09 21:21:36,293 - INFO - Analizing file: eca\FloatingFoundation.shp
+2026-01-09 21:24:47,686 - INFO - Shapes to analyze: 1944
+2026-01-09 21:25:58,962 - INFO - Shapes analyzed: 1000
+2026-01-09 21:33:36,384 - INFO - Shapes analyzed: 1944
+2026-01-09 21:33:36,423 - INFO - Analizing file: lac\FixedFoundation.shp
+2026-01-09 21:33:41,955 - INFO - Shapes to analyze: 1439
+2026-01-09 21:34:10,722 - INFO - Shapes analyzed: 1000
+2026-01-09 21:34:31,594 - INFO - Shapes analyzed: 1439
+2026-01-09 21:34:31,603 - INFO - Analizing file: lac\FloatingFoundation.shp
+2026-01-09 21:34:36,320 - INFO - Shapes to analyze: 614
+2026-01-09 21:35:09,537 - INFO - Shapes analyzed: 614
+2026-01-09 21:35:09,553 - INFO - Analizing file: mena\FixedFoundation.shp
+2026-01-09 21:35:11,473 - INFO - Shapes to analyze: 24
+2026-01-09 21:35:13,294 - INFO - Shapes analyzed: 24
+2026-01-09 21:35:13,326 - INFO - Analizing file: mena\FloatingFoundation.shp
+2026-01-09 21:35:13,894 - INFO - Shapes to analyze: 28
+2026-01-09 21:35:15,267 - INFO - Shapes analyzed: 28
+2026-01-09 21:35:15,279 - INFO - Analizing file: na\FixedFoundation.shp
+2026-01-09 21:36:41,929 - INFO - Shapes to analyze: 1346
+2026-01-09 21:41:29,730 - INFO - Shapes analyzed: 1000
+2026-01-09 21:41:48,745 - INFO - Shapes analyzed: 1346
+2026-01-09 21:41:52,274 - INFO - Analizing file: na\FloatingFoundation.shp
+2026-01-09 21:48:26,204 - INFO - Shapes to analyze: 753
+2026-01-09 21:52:32,022 - INFO - Shapes analyzed: 753
+2026-01-09 21:56:18,366 - INFO - Analizing file: sa\FixedFoundation.shp
+2026-01-09 21:56:19,438 - INFO - Shapes to analyze: 9
+2026-01-09 21:56:20,510 - INFO - Shapes analyzed: 9
+2026-01-09 21:56:20,605 - INFO - Analizing file: sa\FloatingFoundation.shp
+2026-01-09 21:56:21,220 - INFO - Shapes to analyze: 9
+2026-01-09 21:56:21,511 - INFO - Shapes analyzed: 9
+2026-01-09 21:56:21,519 - INFO - Analizing file: ssa\FixedFoundation.shp
+2026-01-09 21:56:22,975 - INFO - Shapes to analyze: 180
+2026-01-09 21:56:26,189 - INFO - Shapes analyzed: 180
+2026-01-09 21:56:26,189 - INFO - Analizing file: ssa\FloatingFoundation.shp
+2026-01-09 21:56:26,742 - INFO - Shapes to analyze: 51
+2026-01-09 21:56:27,498 - INFO - Shapes analyzed: 51

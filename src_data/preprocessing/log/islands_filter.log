@@ -1,0 +1,133 @@
+2026-01-09 13:19:28,757 - INFO - Initial islands: 22471
+
+2026-01-09 13:19:28,757 - INFO - Big islands excluded: 18
+2026-01-09 13:19:28,773 - INFO - Remaining islands after area filter: 15765
+
+2026-01-09 13:19:43,289 - INFO - Iterate islands for population computation.
+2026-01-09 13:19:43,289 - INFO - 0 islands made.
+2026-01-09 13:19:48,323 - INFO - 1000 islands made.
+2026-01-09 13:20:41,796 - INFO - 2000 islands made.
+2026-01-09 13:21:19,481 - INFO - 3000 islands made.
+2026-01-09 13:21:25,267 - INFO - 4000 islands made.
+2026-01-09 13:21:30,603 - INFO - 5000 islands made.
+2026-01-09 13:21:34,387 - INFO - 6000 islands made.
+2026-01-09 13:21:40,998 - INFO - 7000 islands made.
+2026-01-09 13:21:46,048 - INFO - 8000 islands made.
+2026-01-09 13:21:50,579 - INFO - 9000 islands made.
+2026-01-09 13:21:54,281 - INFO - 10000 islands made.
+2026-01-09 13:21:59,298 - INFO - 11000 islands made.
+2026-01-09 13:22:04,295 - INFO - 12000 islands made.
+2026-01-09 13:22:08,968 - INFO - 13000 islands made.
+2026-01-09 13:22:14,359 - INFO - 14000 islands made.
+2026-01-09 13:22:19,545 - INFO - 15000 islands made.
+2026-01-09 13:22:22,462 - INFO - 15764 islands made.
+2026-01-09 13:22:22,478 - INFO - Islands too populated: 25
+2026-01-09 13:22:22,478 - INFO - Remaining islands after population filter: 5562
+
+2026-01-09 13:22:27,432 - INFO - Iterate islands for buffering.
+2026-01-09 13:22:37,834 - INFO - 500 islands made.
+2026-01-09 13:25:27,534 - INFO - 1000 islands made.
+2026-01-09 13:26:05,703 - INFO - 1500 islands made.
+2026-01-09 13:26:13,257 - INFO - 2000 islands made.
+2026-01-09 13:26:23,906 - INFO - 2500 islands made.
+2026-01-09 13:26:34,921 - INFO - 3000 islands made.
+2026-01-09 13:26:45,741 - INFO - 3500 islands made.
+2026-01-09 13:26:52,378 - INFO - 4000 islands made.
+2026-01-09 13:27:03,376 - INFO - 4500 islands made.
+2026-01-09 13:27:12,782 - INFO - 5000 islands made.
+2026-01-09 13:27:33,454 - INFO - 5500 islands made.
+2026-01-09 13:27:34,843 - INFO - 5562 islands made.
+
+2026-01-09 13:27:35,428 - INFO - Iterate for 18 previously excluded big islands intersections.
+2026-01-09 13:27:39,298 - INFO - 5 big islands checked
+2026-01-09 13:27:40,873 - INFO - 10 big islands checked
+2026-01-09 13:27:43,242 - INFO - 15 big islands checked
+2026-01-09 13:27:54,179 - INFO - 18 big islands checked
+2026-01-09 13:27:54,625 - INFO - Too near islands excluded: 257
+
+2026-01-09 13:27:55,259 - INFO - Iterate for 25 previously excluded populated islands intersections.
+2026-01-09 13:27:55,657 - INFO - 5 populated islands checked
+2026-01-09 13:27:55,991 - INFO - 10 populated islands checked
+2026-01-09 13:27:56,029 - INFO - 15 populated islands checked
+2026-01-09 13:27:56,062 - INFO - 20 populated islands checked
+2026-01-09 13:27:56,098 - INFO - 25 populated islands checked
+2026-01-09 13:27:56,112 - INFO - Too near islands excluded: 72
+
+2026-01-09 13:27:59,625 - INFO - Iterate for 6 continents intersections.
+2026-01-09 13:27:59,625 - INFO - Continent 1
+2026-01-09 13:27:59,625 - INFO - Islands to check for intersection: 72
+2026-01-09 13:28:02,781 - INFO - 72 islands checked
+2026-01-09 13:28:02,813 - INFO - Continent 2
+2026-01-09 13:28:02,813 - INFO - Islands to check for intersection: 342
+2026-01-09 13:28:04,408 - INFO - 100 islands checked
+2026-01-09 13:28:06,017 - INFO - 200 islands checked
+2026-01-09 13:28:07,549 - INFO - 300 islands checked
+2026-01-09 13:28:08,229 - INFO - 342 islands checked
+2026-01-09 13:28:08,245 - INFO - Continent 3
+2026-01-09 13:28:08,245 - INFO - Islands to check for intersection: 540
+2026-01-09 13:28:33,167 - INFO - 100 islands checked
+2026-01-09 13:29:00,139 - INFO - 200 islands checked
+2026-01-09 13:29:26,520 - INFO - 300 islands checked
+2026-01-09 13:29:45,192 - INFO - 400 islands checked
+2026-01-09 13:30:04,408 - INFO - 500 islands checked
+2026-01-09 13:30:12,944 - INFO - 540 islands checked
+2026-01-09 13:30:13,117 - INFO - Continent 4
+2026-01-09 13:30:13,117 - INFO - Islands to check for intersection: 548
+2026-01-09 13:31:20,075 - INFO - 100 islands checked
+2026-01-09 13:32:15,290 - INFO - 200 islands checked
+2026-01-09 13:33:22,522 - INFO - 300 islands checked
+2026-01-09 13:34:28,414 - INFO - 400 islands checked
+2026-01-09 13:35:39,602 - INFO - 500 islands checked
+2026-01-09 13:36:30,110 - INFO - 548 islands checked
+2026-01-09 13:36:31,248 - INFO - Continent 5
+2026-01-09 13:36:31,248 - INFO - Islands to check for intersection: 2889
+2026-01-09 13:38:38,776 - INFO - 100 islands checked
+2026-01-09 13:40:36,024 - INFO - 200 islands checked
+2026-01-09 13:42:56,589 - INFO - 300 islands checked
+2026-01-09 13:44:48,948 - INFO - 400 islands checked
+2026-01-09 13:46:32,851 - INFO - 500 islands checked
+2026-01-09 13:48:16,722 - INFO - 600 islands checked
+2026-01-09 13:49:53,172 - INFO - 700 islands checked
+2026-01-09 13:51:19,460 - INFO - 800 islands checked
+2026-01-09 13:52:48,214 - INFO - 900 islands checked
+2026-01-09 13:54:10,592 - INFO - 1000 islands checked
+2026-01-09 13:55:37,326 - INFO - 1100 islands checked
+2026-01-09 13:57:09,293 - INFO - 1200 islands checked
+2026-01-09 13:58:32,518 - INFO - 1300 islands checked
+2026-01-09 14:00:01,436 - INFO - 1400 islands checked
+2026-01-09 14:01:25,500 - INFO - 1500 islands checked
+2026-01-09 14:03:06,536 - INFO - 1600 islands checked
+2026-01-09 14:04:35,223 - INFO - 1700 islands checked
+2026-01-09 14:06:08,593 - INFO - 1800 islands checked
+2026-01-09 14:07:47,485 - INFO - 1900 islands checked
+2026-01-09 14:09:12,635 - INFO - 2000 islands checked
+2026-01-09 14:10:41,184 - INFO - 2100 islands checked
+2026-01-09 14:12:23,726 - INFO - 2200 islands checked
+2026-01-09 14:13:53,828 - INFO - 2300 islands checked
+2026-01-09 14:15:36,160 - INFO - 2400 islands checked
+2026-01-09 14:17:16,113 - INFO - 2500 islands checked
+2026-01-09 14:18:27,187 - INFO - 2600 islands checked
+2026-01-09 14:19:52,807 - INFO - 2700 islands checked
+2026-01-09 14:21:03,859 - INFO - 2800 islands checked
+2026-01-09 14:22:30,988 - INFO - 2889 islands checked
+2026-01-09 14:22:32,047 - INFO - Continent 6
+2026-01-09 14:22:32,047 - INFO - Islands to check for intersection: 0
+2026-01-09 14:22:32,047 - INFO - Too near islands excluded: 1192
+
+2026-01-09 14:22:32,070 - INFO - Remaining islands after all filters: 4043
+
+2026-01-09 14:22:35,770 - INFO - Coordinates 4 rounding
+2026-01-09 14:22:35,786 - INFO - 0 islands made
+2026-01-09 14:23:43,775 - INFO - 2000 islands made
+2026-01-09 14:24:00,893 - INFO - 4000 islands made
+2026-01-09 14:24:00,978 - INFO - 4042 islands made
+2026-01-09 14:24:03,546 - INFO - Cooridnates 3 rounding
+2026-01-09 14:24:03,562 - INFO - 0 islands made
+2026-01-09 14:24:41,872 - INFO - 2000 islands made
+2026-01-09 14:24:55,258 - INFO - 4000 islands made
+2026-01-09 14:24:55,437 - INFO - 4042 islands made
+2026-01-09 14:24:58,844 - INFO - Coordinates 2 rounding
+2026-01-09 14:24:58,860 - INFO - 0 islands made
+2026-01-09 14:25:09,388 - INFO - 2000 islands made
+2026-01-09 14:25:12,609 - INFO - 4000 islands made
+2026-01-09 14:25:12,677 - INFO - 4042 islands made

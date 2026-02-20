@@ -1,0 +1,14 @@
+bs4
+earthengine-api
+geopandas
+logging
+matplotlib
+numpy
+openpyxl
+pyproj
+rasterio
+rtree
+scikit-learn
+seaborn
+shapely
+utm
