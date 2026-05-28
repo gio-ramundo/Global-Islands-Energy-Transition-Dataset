@@ -40,7 +40,7 @@ last_image = sorted_collection.first()
 timestamp_ms = last_image.get('system:time_start').getInfo()
 last_date = datetime.datetime.fromtimestamp(timestamp_ms/1000.0)
 logging.info(f"Last image date: {last_date}")
-# Two years window
+# Three years window
 dataset = dataset.filterDate("2022-01-01", "2024-12-31")
 
 def mean_evi(image):
